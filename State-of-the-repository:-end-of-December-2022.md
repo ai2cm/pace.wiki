@@ -13,9 +13,11 @@ Pace was designed and implemented originally at AI2 in the course of 3 years of 
 Core team:
 Johann Dahm, Florian Deconinck, Oliver Elbert, Jeremy McGibbon, Tobias Wicky, Elynn Wu, Oliver Fuhrer, Eddie Davis, 
 
-Partners:
-ETH's SPCL and ETH's CSCS
-NOAA and GFDL
+Partners:  
+ETH's SPCL  
+ETH's CSCS  
+NOAA  
+GFDL  
 NASA
 
 
